@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adpro Industry</title>
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">Adpro Industry</div>
+
+<div class="hamburger" onclick="toggleMenu()">
+<div></div>
+<div></div>
+<div></div>
+</div>
+
+<nav id="navMenu">
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="service.html">Service</a></li>
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>Grow Your Business With Us</h1>
+<p>Professional Advertising & Marketing Solutions</p>
+<button onclick="alert('Welcome to Adpro Industry!')">Get Started</button>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section>
+<h2 class="section-title">Our Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Digital Marketing</h3>
+<p>We help your business grow online professionally.</p>
+</div>
+
+<div class="card">
+<h3>Brand Strategy</h3>
+<p>Build a powerful and trusted brand identity.</p>
+</div>
+
+<div class="card">
+<h3>Social Media Ads</h3>
+<p>Reach millions of potential customers easily.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio">
+<h2 class="section-title">Our Work</h2>
+
+<div class="grid">
+
+<img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0">
+
+<img src="https://images.unsplash.com/photo-1559028012-481c04fa702d">
+
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section>
+<h2 class="section-title">Contact Us</h2>
+
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+</section>
+
+<footer>
+<p>&copy2026 Adpro Industry | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
